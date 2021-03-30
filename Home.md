@@ -16,5 +16,5 @@ Your file will download. UnZip. There are things to replace and modify if you wa
 
 **Second step**
 
-Open up `src/main/java/com/example/examplemod/ExampleMod.java`. This can be thought of as the entrypoint to your mod, and is the class that is loaded, analyzed and executed by the Minecraft Forge loader. Thiking of it as `int main()` is a good idea.  
+Open up `src/main/java/com/example/examplemod/ExampleMod.java`. This can be thought of as the entrypoint to your mod, and is the class that is loaded, analyzed and executed by the Minecraft Forge loader. Thinking of it as `int main()` is a good idea.  
 
