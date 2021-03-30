@@ -10,4 +10,7 @@ Second, what is this "Forge" thing? If you want to know the gritty details, head
 
 **First step**
 
-Given the somewhat hacker community-esque nature of Forge, you'll be often confused about what to actually do to make a mod. 
+Given the somewhat hacker community-esque nature of Forge, you'll be often confused about what to actually do to make a mod. Fortunately, the Forge community has built a basic "boilerplate" code base that we can download and modify to bootstrap our efforts. Head over to [http://files.minecraftforge.net/](http://files.minecraftforge.net/) and download the latest (or preferred) MDK (Minecraft Developer Kit). WARNING: the site this thing takes you to in order to download the files is a spam-filled cluster of advertisements; to properly download what you want, wait a minute for the timer in the top-right corner to count to zero and then click "Skip". 
+
+Your file will download. UnZip. 
+
